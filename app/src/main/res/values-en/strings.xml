@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Tips</string>
+    <string name="main_title">Daily Tips</string>
+    <string name="detail_toolbar_title">Details</string>
+    <string name="day_format">Day %d</string>
+    <string name="tip_image_desc">Tip image</string>
+
+    <string name="tip_1_title">Wake up at the same time every day</string>
+    <string name="tip_1_desc">A consistent wake-up schedule helps regulate your biological clock.</string>
+    <string name="tip_1_detail">Waking up at the same time every day helps establish your body\'s circadian rhythms. When your alarm goes off at 6:00–7:00 AM consistently, your body adapts and starts waking up naturally. This improves sleep quality, boosts energy levels, and promotes stable mood throughout the day. Start by setting your alarm for the same time even on weekends — you\'ll notice the difference in 2–3 weeks.</string>
+
+    <string name="tip_2_title">Make your bed right after waking up</string>
+    <string name="tip_2_desc">A small habit that starts a productive day.</string>
+    <string name="tip_2_detail">A made bed is the first small victory of the day that triggers a chain of productive actions. This simple ritual takes just 2 minutes but gives a sense of completion and order. Coming home in the evening to a tidy bed will lift your mood. Start with this habit, and it will pull other healthy habits along with it.</string>
+
+    <string name="tip_3_title">Drink a glass of water on an empty stomach</string>
+    <string name="tip_3_desc">Kickstarts metabolism and replenishes fluids lost overnight.</string>
+    <string name="tip_3_detail">During the night, your body loses up to 1 liter of water through breathing and sweating. A glass of water on an empty stomach helps replenish this deficit, kickstarts metabolism, and helps your body start the day right. Add a slice of lemon for extra benefits — vitamin C will strengthen your immunity. Make it a habit, and within a week you\'ll notice improved well-being.</string>
+
+    <string name="tip_4_title">Do morning exercises or light stretching</string>
+    <string name="tip_4_desc">Warm-up helps wake up and boosts your body\'s tone.</string>
+    <string name="tip_4_detail">A 10–15 minute morning warm-up awakens the body, improves circulation, and oxygenates the brain. It doesn\'t have to be an intense workout — simple exercises like bends, squats, and joint rotations are enough. Regular morning exercise reduces the risk of back and neck pain, especially if you work at a computer. Morning physical activity also increases the production of endorphins — happiness hormones.</string>
+
+    <string name="tip_5_title">Take a contrast shower</string>
+    <string name="tip_5_desc">Improves circulation and energizes you for the whole day.</string>
+    <string name="tip_5_detail">A contrast shower — alternating hot and cold water — is a powerful tool for alertness. It improves blood circulation, strengthens blood vessels, and stimulates the immune system. Start with comfortable warm water, then switch to cool water for 15–30 seconds. Gradually increase the temperature contrast. Within a few days, you\'ll notice that you wake up faster and feel more energized.</string>
+
+    <string name="tip_6_title">Walk outdoors for at least 20 minutes</string>
+    <string name="tip_6_desc">Fresh air improves mood and reduces stress.</string>
+    <string name="tip_6_detail">A daily walk outdoors is one of the simplest and most effective ways to improve health. Walking reduces stress levels, improves mood, and stimulates creative thinking. Sunlight helps the body produce vitamin D, which is important for bones and immunity. Try walking without your phone — it will become a real walking meditation.</string>
+
+    <string name="tip_7_title">Give up sugar or sugary drinks</string>
+    <string name="tip_7_desc">Reduces disease risk and improves well-being.</string>
+    <string name="tip_7_detail">Excess sugar is one of the main causes of excess weight, fatigue, and skin problems. Sugary drinks are especially insidious: one glass of soda contains up to 10 teaspoons of sugar. Replace sugary drinks with water, unsweetened tea, or fruit-infused water. The first days may be difficult, but after a week the sugar cravings will decrease, and your energy will become more stable.</string>
+
+    <string name="tip_8_title">Have dinner no later than 3 hours before bed</string>
+    <string name="tip_8_desc">Promotes quality sleep and normal digestion.</string>
+    <string name="tip_8_detail">Late dinner disrupts digestion and worsens sleep quality. When you eat 3 hours before bedtime, your body has time to digest food and prepare for rest. This also helps control weight and reduces the risk of heartburn. If you feel hungry before bed, drink a glass of kefir or eat a small handful of nuts.</string>
+
+    <string name="tip_9_title">Go to bed at the same time every night</string>
+    <string name="tip_9_desc">Regular sleep is the foundation of good health and energy.</string>
+    <string name="tip_9_detail">A regular sleep schedule is just as important as a regular wake-up time. Going to bed before 11 PM allows your body to go through all the necessary sleep phases, including deep restorative sleep. Chronic sleep deprivation leads to decreased immunity, impaired memory, and increased irritability. Create an evening ritual: dim the lights, put away your phone, and relax.</string>
+
+    <string name="tip_10_title">Stretch before bed or after work</string>
+    <string name="tip_10_desc">Relieves muscle tension and improves flexibility.</string>
+    <string name="tip_10_detail">Stretching helps relieve muscle tension accumulated during the day and prepares the body for sleep. Even 5–10 minutes of gentle stretching will improve flexibility and reduce injury risk. Stretching is especially beneficial for those who sit a lot: it relieves the lower back and loosens the shoulders. Make movements smooth, without sudden jerks, breathe deeply and calmly.</string>
+
+    <string name="tip_11_title">Plan your day the night before</string>
+    <string name="tip_11_desc">A structured day is the key to productivity.</string>
+    <string name="tip_11_detail">Evening planning allows you to start the morning with a clear understanding of tasks. Write down 3 main tasks for tomorrow — this will reduce morning anxiety and help you focus. The three-task method works better than long lists: you know your priorities exactly. Planning also helps unload thoughts from your head, which promotes peaceful sleep.</string>
+
+    <string name="tip_12_title">Clean your workspace after work</string>
+    <string name="tip_12_desc">Order at the workplace means order in the mind.</string>
+    <string name="tip_12_detail">A clean workspace the next morning is a gift to yourself. Clutter on the desk creates visual noise and distracts attention. Spend 5 minutes in the evening tidying up: put away cups, organize documents, wipe the table. Research shows that people work significantly more productively in a clean space.</string>
+
+    <string name="tip_13_title">Don\'t check your phone for the first hour after waking</string>
+    <string name="tip_13_desc">A screen-free morning means a clear mind and calm start.</string>
+    <string name="tip_13_detail">The first hour of the morning sets the tone for the whole day. When you immediately grab your phone, your brain switches to reactive mode — you react to others\' messages and news instead of focusing on your goals. Use the morning for yourself: exercise, breakfast, planning. Try a week without your phone in the morning and feel the difference in your level of calm.</string>
+
+    <string name="tip_14_title">Read at least 10 pages of a book daily</string>
+    <string name="tip_14_desc">Reading expands horizons and develops thinking.</string>
+    <string name="tip_14_detail">10 pages a day is about 18 books a year. Reading develops critical thinking, expands vocabulary, and improves memory. Fiction develops empathy, while non-fiction provides new knowledge and tools. Read paper books before bed instead of screens — this will also improve sleep quality.</string>
+
+    <string name="tip_15_title">Organize files on your computer</string>
+    <string name="tip_15_desc">Digital order saves time and reduces stress.</string>
+    <string name="tip_15_detail">Digital clutter slows down work no less than physical clutter. Spend 10 minutes a day tidying up: delete unnecessary files, sort downloads, organize folders. Create a clear file and folder naming system. Regular digital cleaning saves time searching for documents and reduces stress from information chaos.</string>
+
+    <string name="tip_16_title">Get rid of one unnecessary thing at home each day</string>
+    <string name="tip_16_desc">Minimalism at home brings clarity and peace.</string>
+    <string name="tip_16_detail">The one-thing-a-day rule is a gentle path to minimalism. In a month, you\'ll get rid of 30 unnecessary items, freeing up space and mind. It could be old clothes, a broken gadget, or a book you won\'t open. Donate items to charity or recycling — this way your habit will benefit others too.</string>
+
+    <string name="tip_17_title">Track your finances</string>
+    <string name="tip_17_desc">Expense control is the first step to financial freedom.</string>
+    <string name="tip_17_detail">Recording expenses is the first step to financial awareness. When you see where money goes, you can optimize spending. Use a notebook or an app — consistency is important, not the tool. After a month of records, you\'ll discover surprising patterns and can redirect money to truly important goals.</string>
+
+    <string name="tip_18_title">Dedicate time to deep work</string>
+    <string name="tip_18_desc">Deep work improves the quality of results.</string>
+    <string name="tip_18_detail">Deep work is concentration on a complex task without distractions for 45–60 minutes. During this time, turn off notifications, close social media, and focus on one thing. Research shows that an hour of deep work can replace 3–4 hours of scattered labor. Schedule deep work blocks for your peak productivity times.</string>
+
+    <string name="tip_19_title">Give up TV or limit news consumption</string>
+    <string name="tip_19_desc">Less information noise means more inner peace.</string>
+    <string name="tip_19_detail">A constant stream of negative news increases anxiety and stress levels. Limit news watching to 15 minutes a day from trusted sources. Spend the freed time on reading, learning, or communicating with loved ones. You\'ll be surprised how few truly important events you\'ll miss and how much peace you\'ll gain.</string>
+
+    <string name="tip_20_title">Take breaks using the Pomodoro technique</string>
+    <string name="tip_20_desc">Pomodoro helps maintain focus and avoid burnout.</string>
+    <string name="tip_20_detail">The Pomodoro technique suggests working in 25-minute blocks with 5-minute breaks. After four blocks, take a longer break of 15–30 minutes. This method helps maintain concentration and prevents mental fatigue. During breaks, stand up, stretch, drink water — don\'t sit on your phone, let your brain rest.</string>
+
+    <string name="tip_21_title">Practice meditation or silence</string>
+    <string name="tip_21_desc">Meditation reduces anxiety and improves focus.</string>
+    <string name="tip_21_detail">Meditation is training attention and mindfulness. Start with 5 minutes: sit comfortably, close your eyes, and focus on your breathing. Thoughts will come — that\'s normal, just return your attention to breathing. Regular meditation lowers cortisol levels, improves focus, and emotional resilience. The best time is morning or before bed.</string>
+
+    <string name="tip_22_title">Keep a gratitude journal</string>
+    <string name="tip_22_desc">Gratitude changes the perception of life for the better.</string>
+    <string name="tip_22_detail">Every evening, write down 3 things you\'re grateful for. These can be simple moments: delicious coffee, a friend\'s smile, nice weather. The practice of gratitude switches the brain from looking for problems to noticing the good. Research shows that people who keep gratitude journals feel significantly happier and sleep better.</string>
+
+    <string name="tip_23_title">Learn something new every day</string>
+    <string name="tip_23_desc">Continuous learning is an investment in your future.</string>
+    <string name="tip_23_detail">Dedicate 15 minutes a day to learning a new skill or knowledge. It could be a foreign language, programming, playing a musical instrument, or any other skill. Continuous learning maintains brain neuroplasticity and slows cognitive aging. Use online courses, podcasts, video lessons — knowledge has never been so accessible.</string>
+
+    <string name="tip_24_title">Visualize your goals morning or evening</string>
+    <string name="tip_24_desc">Visualization helps move toward goals consciously.</string>
+    <string name="tip_24_detail">In the morning or evening, spend a few minutes visualizing: imagine achieving your goals. Visualization activates the same brain areas as real action, creating neural connections for success. Athletes use this method to improve results. Be specific: imagine details — what you see, hear, feel when you achieve the goal.</string>
+
+    <string name="tip_25_title">Analyze your day</string>
+    <string name="tip_25_desc">Reflection helps learn from your own experience.</string>
+    <string name="tip_25_detail">Evening reflection is a powerful tool for personal growth. Ask yourself three questions: what went well? What can be improved? What did I learn today? Writing down answers helps extract lessons from everyday experience. Over time, you\'ll notice patterns and can consciously adjust your behavior for better results.</string>
+
+    <string name="tip_26_title">Don\'t complain throughout the day</string>
+    <string name="tip_26_desc">Positive thinking forms new neural connections.</string>
+    <string name="tip_26_detail">Complaints reinforce negative thinking and push others away. Try to notice how many times a day you complain and reframe each thought positively. This isn\'t suppressing emotions but a conscious choice of focus. After a month of practice, positive thinking will become natural and habitual.</string>
+
+    <string name="tip_27_title">Praise yourself for completed tasks</string>
+    <string name="tip_27_desc">Self-esteem grows with each recognition of your successes.</string>
+    <string name="tip_27_detail">We often criticize ourselves for mistakes but forget to praise ourselves for achievements. Every evening, note at least 3 tasks you\'ve completed. It could be anything: from a work project to a cooked dinner. Self-encouragement strengthens motivation and forms positive self-esteem. Small victories add up to big achievements.</string>
+
+    <string name="tip_28_title">Call or text loved ones every day</string>
+    <string name="tip_28_desc">Connection with loved ones strengthens emotional health.</string>
+    <string name="tip_28_detail">In the daily rush, we often forget about the most important people. One call or message to parents, a friend, or partner takes just 5 minutes but strengthens relationships. Social connections are one of the main factors of happiness and longevity. Don\'t wait for an occasion — call just because, ask how they\'re doing, and listen attentively to the answer.</string>
+
+    <string name="tip_29_title">Give a compliment to at least one person daily</string>
+    <string name="tip_29_desc">Compliments create an atmosphere of trust and warmth.</string>
+    <string name="tip_29_detail">A sincere compliment can change someone\'s day. Notice the good in people and say it. The habit of noticing others\' virtues makes you a more attentive and positive person. Compliments create an atmosphere of goodwill around you and strengthen social bonds.</string>
+
+    <string name="tip_30_title">Perform a small act of kindness every day</string>
+    <string name="tip_30_desc">Kindness makes the world better and fills life with meaning.</string>
+    <string name="tip_30_detail">Every day, do something good for another person: hold the door, give up your seat, help a colleague. Small acts of kindness trigger a chain reaction of kindness. Research shows that helping others increases the happiness level of the helper. Kindness is a muscle that strengthens with practice.</string>
+</resources>
