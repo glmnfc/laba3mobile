@@ -1,47 +1,32 @@
 package com.example.laba3
 
+import android.content.Intent
 import android.os.Bundle
-import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.example.laba3.ui.theme.Laba3Theme
+import androidx.appcompat.app.AppCompatActivity
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 
-class MainActivity : ComponentActivity() {
+class MainActivity : AppCompatActivity() {
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContent {
-            Laba3Theme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+        setContentView(R.layout.activity_main)
+
+        supportActionBar?.title = getString(R.string.main_title)
+
+        val recyclerView = findViewById<RecyclerView>(R.id.recyclerView)
+        recyclerView.layoutManager = LinearLayoutManager(this)
+
+        val tips = TipData.getTips()
+        val adapter = TipAdapter(tips) { tip ->
+            val intent = Intent(this, TipDetailActivity::class.java).apply {
+                putExtra(TipDetailActivity.EXTRA_DAY_NUMBER, tip.dayNumber)
+                putExtra(TipDetailActivity.EXTRA_TITLE_RES_ID, tip.titleResId)
+                putExtra(TipDetailActivity.EXTRA_DETAIL_RES_ID, tip.detailResId)
+                putExtra(TipDetailActivity.EXTRA_IMAGE_RES_ID, tip.imageResId)
             }
+            startActivity(intent)
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    Laba3Theme {
-        Greeting("Android")
+        recyclerView.adapter = adapter
     }
 }
